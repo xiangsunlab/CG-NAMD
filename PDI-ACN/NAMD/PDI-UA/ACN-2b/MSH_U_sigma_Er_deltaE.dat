@@ -1,0 +1,13 @@
+Parameters computed from input energy file: Energy_BrightCT1CT2GS.dat
+The units of them are the same as input: kcal/mol
+XY denotes the pair of states; <U_XY> is the mean of energy gap;
+sigma^2 is the variance of U; Er_XY is the reorganization energy;
+deltaE_XY = -Er_XY - <U_XY> is the reaction free energy.
+----------------------------------------------------------------------
+  XY        <U_XY>      sigma^2        Er_XY    deltaE_XY
+  12      -7.35467      54.7952      45.9567      -38.602
+  13      -7.37495      55.0346      46.1575     -38.7826
+  23    -0.0202831      200.379      168.057     -168.037
+  14       31.5829      4.88341      4.09571     -35.6786
+  24       38.9376      50.2985      42.1853     -81.1229
+  34       38.9579      50.2822      42.1716     -81.1295

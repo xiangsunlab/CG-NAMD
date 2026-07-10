@@ -1,0 +1,41 @@
+$molecule
+read mol.txt
+$end
+
+$rem
+JOBTYPE               sp       ! single point charge calculation
+exchange              PBE
+CORRELATION           PBE
+BASIS                 def2-SV(P)
+SYM_IGNORE            TRUE      !
+purecart              2222      !
+separate_jk           TRUE      !
+derscreen             FALSE     !
+ideriv                0         !
+MAX_SCF_CYCLES        5000      !
+scf_convergence       8         ! for SP, default is 5 ; for opt/freq, default is 8
+CIS_DYNAMIC_MEM       True      ! using dynamic memory for large TDDFT calculation
+MEM_STATIC            16000     ! static memory for storing data.
+MEM_TOTAL             180000    !
+max_cis_cycles        500000    !
+CIS_N_ROOTS           15        ! number of excited states
+CIS_SINGLETS          true      ! compute singlet excited states, default is true
+CIS_TRIPLETS          false     ! compute triplet excited states, default is true
+RPA                   2         ! false: TDA-DFT, true: TDA- and TDDFT , 2: TDDFT
+POP_MULLIKEN          -1        ! get Mulliken Charge for ground and excited states
+GUI                   2         ! for producing wavefunction .fchk file
+state_analysis        true      ! state analysis module
+MOLDEN_FORMAT         true      ! generate molden formatted NTO
+RESP_CHARGES          2
+sts_fcd               true
+sts_fed               true
+sts_donor             1-50
+sts_acceptor          51-100
+$end
+
+
+
+
+
+
+
